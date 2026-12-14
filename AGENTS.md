@@ -3,6 +3,8 @@
 wlanpi-hotspot is the Debian package for the WLAN Pi hotspot mode: a
 wireless access point on the WLAN Pi, set up with `quickstart-hotspot`.
 
+Follow the org-wide agent guidance in [WLAN-Pi/developers](https://github.com/WLAN-Pi/developers/blob/main/agents/AGENTS.md).
+
 ## Every change
 
 - Comments explain why, not what. Keep a comment only for what the code
